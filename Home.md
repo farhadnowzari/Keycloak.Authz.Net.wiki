@@ -1,5 +1,3 @@
-# Keycloak.Authz.Net
-
 This library is created to bring the Keycloak's fine-grained authorization to C#.
 
 If you want to learn more about how to configure keycloak as an authorization server, check [this video](https://www.youtube.com/watch?v=E5g50CVRGv8) or if you are not a visual learner, check the [official keycloak documentation](https://www.keycloak.org/docs/latest/authorization_services/index.html).
